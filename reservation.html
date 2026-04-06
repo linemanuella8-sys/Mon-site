@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+		<meta charset="UTF-8">
+		<title>Réservation d'hôtel</title>
+		<link rel="stylesheet" href="reservation.css">
+</head>
+<body>
+    <h1>Réservation d'hôtel</h1>
+	<form>
+	    <div class="form-grid">
+		 <!-- Nom et prénom -->
+		 <div>
+			<label for="nom">Nom :</label>
+			<input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+		</div>
+		<div>
+		    <label for="prenom">Prénom :</label>
+			<input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required>
+		</div>
+		<!-- Email et téléphone -->
+		<div>
+			<label for="email">Adresse email :</label>
+			<input type="email" id="email" name="email" placeholder="exemple@email.com"
+required>
+		</div>
+		<div>
+			<label for="tel">Téléphone :</label>
+			<input type="tel" id="tel" name="tel" placeholder="+228 90 00 00 00">
+		</div>
+		<!-- Dates -->
+		<div>
+			<label for="arrivee">Date d'arrivée :</label>
+			<input type="date" id="arrivee" name="arrivee" required>
+		</div>
+		<div>
+			<label for="depart">Date de départ :</label>
+			<input type="date" id="depart" name="depart" required>
+		</div>
+		<!-- Nombre de personnes -->
+		<div>
+			<label for="adulte">Nombre d'adultes :</label>
+			<input type="number" id="adulte" name="adulte" min="1" max="10" value="1">
+		</div>
+		<div>
+			<label for="enfant">Nombre d'enfants :</label>
+			<input type="number" id="enfant" name="enfant" min="0" max="10" value="0">
+		</div>
+		<!-- Type de chambre -->
+		<div>
+			<label for="chambre">Type de chambre :</label>
+			<select id="chambre" name="chambre">
+			<option value="">-- Choisissez --</option>
+			<option value="standard">Standard</option>
+			<option value="deluxe">Deluxe</option>
+			<option value="suite">Suite</option>
+		</select>
+	</div>
+	<!-- Préférence de vue -->
+	<div>
+			<label>Préférence de vue :</label>
+			<div class="inline-group">
+			<input type="radio" id="mer" name="vue" value="Mer">
+			<label for="mer">Vue sur mer</label>
+			<input type="radio" id="jardin" name="vue" value="Jardin">
+			<label for="jardin">Vue sur jardin</label>
+	</div>
+	</div>
+	<!-- Couleur préférée -->
+	<div>
+			<label for="couleur">Couleur préférée (pour la déco) :</label>
+			<input type="color" id="couleur" name="couleur">
+	</div>
+	<!-- Niveau de confort -->
+	<div>
+			<label for="confort">Niveau de confort souhaité :</label>
+			<input type="range" id="confort" name="confort" min="1" max="10">
+	</div>
+	<!-- Services supplémentaires -->
+	<div class="full-width">
+			<label>Services supplémentaires :</label>
+			<div class="inline-group">
+			<input type="checkbox" id="spa" name="services" value="spa">
+			<label for="spa">Accès spa</label>
+			<input type="checkbox" id="piscine" name="services" value="piscine">
+			<label for="piscine">Piscine</label>
+			<input type="checkbox" id="petitdej" name="services" value="petitdej">
+			<label for="petitdej">Petit-déjeuner</label>
+	</div>
+	</div>
+	<!-- Mot de passe -->
+	<div class="full-width">
+			<label for="password">Mot de passe pour accéder à votre compte client :</label>
+			<input type="password" id="password" name="password" placeholder="********">
+	</div>
+	</div>
+	<!-- Bouton -->
+	<div class="button-center">
+			<button type="submit">Réserver</button>
+	</div>
+	</form>
+</body>
+</html>

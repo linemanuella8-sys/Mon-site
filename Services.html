@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - FootShop CI</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Page Services spécifique */
+        body {
+            background: #f0f8f5;
+        }
+
+        #services {
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        #services h2 {
+            font-size: 42px;
+            color: #f97316; /* orange vif */
+            margin-bottom: 10px;
+        }
+
+        .services-desc {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 60px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .service-card {
+            background: white;
+            padding: 40px 25px;
+            border-radius: 25px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+            border-top: 6px solid #f97316;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+        }
+
+        .service-icon {
+            font-size: 60px;
+            color: #f97316;
+            margin-bottom: 20px;
+            transition: transform 0.4s ease, color 0.3s;
+        }
+
+        .service-card:hover .service-icon {
+            transform: rotate(15deg) scale(1.2);
+            color: #ea580c;
+        }
+
+        .service-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #0a7a2f;
+        }
+
+        .service-card p {
+            font-size: 16px;
+            color: #444;
+            line-height: 1.6;
+        }
+
+        footer {
+            background: #0a7a2f;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 80px;
+        }
+
+        @media (max-width: 768px) {
+            #services h2 {
+                font-size: 32px;
+            }
+
+            .service-card {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1>Boutique de Maillot CI</h1>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="produits.html">Produits</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="localisation.html">Localisation</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="services" class="page-section">
+    <h2>✨ Nos Services</h2>
+    <p class="services-desc">
+        Chez FootShop CI, nous vous offrons une expérience d’achat simple, rapide et sécurisée. 
+        Découvrez nos services premium pour que vos achats de maillots se passent parfaitement !
+    </p>
+    <div class="services">
+        <div class="service-card">
+            <div class="service-icon">🚚</div>
+            <h3>Livraison rapide (Yango)</h3>
+            <p>Livraison express à Abidjan et dans toute la Côte d’Ivoire. Recevez votre maillot en toute sécurité, directement chez vous !</p>
+        </div>
+        <div class="service-card">
+            <div class="service-icon">🔄</div>
+            <h3>Retours faciles</h3>
+            <p>Pas satisfait ? Pas de problème ! Retour ou échange sous 7 jours, simple et rapide, sans frais cachés.</p>
+        </div>
+        <div class="service-card">
+            <div class="service-icon">🔒</div>
+            <h3>Paiement sécurisé</h3>
+            <p>Paiements via Mobile Money, PayPal, MoneyGram ou cartes bancaires. Vos transactions sont 100% sécurisées.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 FootShop - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
